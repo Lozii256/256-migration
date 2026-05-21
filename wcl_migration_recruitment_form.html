@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WCL 256 Server Migration Recruitment</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: radial-gradient(circle at top, #27314a 0%, #10131c 42%, #05060a 100%);
+      color: #f5f7fb;
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 32px 18px 60px;
+    }
+
+    .hero {
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: linear-gradient(135deg, rgba(255, 81, 47, 0.18), rgba(25, 32, 51, 0.92));
+      border-radius: 28px;
+      padding: 42px 28px;
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+      margin-bottom: 24px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -80px;
+      top: -80px;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background: rgba(255, 99, 71, 0.14);
+      filter: blur(3px);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #ffd6c9;
+      font-weight: 700;
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(34px, 6vw, 64px);
+      line-height: 1.05;
+      letter-spacing: -1.5px;
+      margin-bottom: 18px;
+      max-width: 850px;
+    }
+
+    .hero p {
+      color: #d6dbea;
+      max-width: 760px;
+      font-size: 18px;
+      margin-bottom: 26px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      padding: 14px 20px;
+      border-radius: 14px;
+      font-weight: 800;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.9;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #ff512f, #f09819);
+      color: #111;
+    }
+
+    .btn-secondary {
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin: 22px 0;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.075);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 22px;
+      padding: 22px;
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.24);
+    }
+
+    .card h2 {
+      font-size: 22px;
+      margin-bottom: 12px;
+      color: #ffffff;
+    }
+
+    .card h3 {
+      font-size: 18px;
+      margin-bottom: 10px;
+      color: #ffd2c2;
+    }
+
+    .card p,
+    .card li {
+      color: #d3d8e8;
+      font-size: 15px;
+    }
+
+    ul {
+      padding-left: 18px;
+    }
+
+    li {
+      margin: 7px 0;
+    }
+
+    .wide {
+      grid-column: span 2;
+    }
+
+    .full {
+      grid-column: 1 / -1;
+    }
+
+    .form-preview {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .field {
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(0, 0, 0, 0.24);
+      color: #e8ecf7;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 14px;
+    }
+
+    .notice {
+      border-left: 4px solid #ff8a3d;
+      padding: 14px 16px;
+      background: rgba(255, 138, 61, 0.1);
+      border-radius: 14px;
+      color: #ffe8d6;
+      margin-top: 14px;
+    }
+
+    footer {
+      text-align: center;
+      color: #8991a8;
+      font-size: 13px;
+      margin-top: 28px;
+    }
+
+    @media (max-width: 800px) {
+      .grid,
+      .form-preview {
+        grid-template-columns: 1fr;
+      }
+
+      .wide,
+      .full {
+        grid-column: auto;
+      }
+
+      .hero {
+        padding: 34px 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div class="badge">Dark War: Survival · Server 256 · WCL</div>
+      <h1>WCL Migration Recruitment</h1>
+      <p>
+        Server 256 WCL is recruiting active and loyal players for migration.
+        We welcome warriors who value teamwork, discipline, growth, and victory.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://forms.gle/REPLACE_WITH_YOUR_GOOGLE_FORM_LINK" target="_blank">Apply for Migration</a>
+        <a class="btn btn-secondary" href="#requirements">Check Requirements</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Server</h3>
+        <p>256 Server</p>
+      </div>
+      <div class="card">
+        <h3>Alliance</h3>
+        <p>WCL</p>
+      </div>
+      <div class="card">
+        <h3>Leader</h3>
+        <p>Lozii</p>
+      </div>
+
+      <div class="card wide" id="requirements">
+        <h2>Migration Requirements</h2>
+        <ul>
+          <li>Active participation in alliance and server events</li>
+          <li>Respectful attitude toward allies and server rules</li>
+          <li>Willingness to follow rally, defense, and war commands</li>
+          <li>Stable growth mindset and long-term activity</li>
+          <li>Screenshot proof of power, APC, and main stats may be requested</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Preferred Players</h2>
+        <ul>
+          <li>Strong APC users</li>
+          <li>Event-focused players</li>
+          <li>Team players</li>
+          <li>Fighters with good communication</li>
+        </ul>
+      </div>
+
+      <div class="card full">
+        <h2>Application Information</h2>
+        <p>Please prepare the following information before applying.</p>
+        <div class="form-preview">
+          <div class="field">Nickname</div>
+          <div class="field">Current Server</div>
+          <div class="field">Total Power</div>
+          <div class="field">Main APC Power</div>
+          <div class="field">Vehicle Power / Hero Setup</div>
+          <div class="field">Discord ID or Contact</div>
+          <div class="field">Language</div>
+          <div class="field">Screenshot Links</div>
+        </div>
+        <div class="notice">
+          Important: False information may result in rejection. Please submit accurate screenshots and power details.
+        </div>
+      </div>
+
+      <div class="card full">
+        <h2>About WCL</h2>
+        <p>
+          WCL is a competitive alliance in Server 256. We are building a strong migration group with disciplined members,
+          active fighters, and players who understand the importance of unity. Join us and fight together for server dominance.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      © WCL · Server 256 · Dark War: Survival Migration Recruitment
+    </footer>
+  </main>
+</body>
+</html>
